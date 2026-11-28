@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tabla_Ticketing</title>
 </head>
+
 <body>
-    <header> 
-        <h1>Ticketing</h1> 
+    <header>
+        <h1>Ticketing</h1>
         <p>Iker Herráez</p>
     </header>
-    
-<hr>
+
+    <hr>
     <nav>
         <ul>
             <li><a href="CoordinacioEscenaris_AdrianMacias.html">Coordinación de Escenarios</a></li>
@@ -21,14 +23,12 @@
             <li><a href="../index.html">Volver</a></li>
         </ul>
     </nav>
-</hr>
-<hr>
+    <hr>
     <main>
         <section>
             <h2>Resumen de Ventas por Tipos</h2>
             <table border="1">
                 <thead>
-
                     <tr>
                         <th colspan="6">Datos Ecónomicos</th>
                     </tr>
@@ -41,7 +41,7 @@
                         <th>Metodo de Pago ▲ ▼</th>
                         <th>Importe Final ▲ ▼</th>
                     </tr>
-                    
+
                 </thead>
                 <tbody>
                     <tr>
@@ -135,7 +135,7 @@
 
             </table>
         </section>
-<hr>
+        <hr>
         <section>
             <h2>Reclamación de Usuario</h2>
             <form action="#" method="get">
@@ -143,33 +143,30 @@
                     <legend>Datos del Usuario</legend>
                     <div>
                         <label for="comanda">Número de Comanda:</label>
-                        <input type="number"
-                        id="comanda"
-                        name="comanda"
-                        min="0"
-                        max="9999999999"
-                        required>
+                        <input type="number" id="comanda" name="comanda" min="0" max="9999999999" required>
                     </div>
                     <br>
                     <div>
                         <label for="fecha">Fecha de la Compra:</label>
-                        <input type="date"
-                        id="fecha"
-                        name="fecha"
-                        required>
+                        <input type="date" id="fecha" name="fecha" required>
                     </div>
                     <br>
                     <div>
                         <label for="correo">Correo Electrónico:</label>
-                        <input type="email"
-                        id="correo"
-                        name="correo"
-                        placeholder="tu.email@ejemplo.com"
-                        required>
+                        <input type="email" id="correo" name="correo" placeholder="tu.email@ejemplo.com" required>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="reset" value="Borrar formulario">
+                        <input type="submit" value="Enviar reclamación">
                     </div>
                 </fieldset>
             </form>
         </section>
     </main>
+    <footer>
+        <p>© 2026 StandBy Ticketing. Todos los derechos reservados.</p>
+    </footer>
 </body>
+
 </html>
