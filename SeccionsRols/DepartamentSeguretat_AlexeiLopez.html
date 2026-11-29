@@ -3,40 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seguretat</title>
+    <title>Seguridad</title>
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-    <h1>Departament de Seguretat</h1>
-    <p>Panell d'exemple per consultar accessos a zones restringides i demanar un passi VIP</p>
+    <h1>Departamento de Seguridad</h1>
+    <p>Panel de ejemplo para consultar accesos a zonas restringidas y solicitar un pase VIP</p>
 
-    <h2>Registre d'Accessos i Zones</h2>
+    <h2>Registro de Accessos y Zonas</h2>
     <table>
         <tr>
             <th>Zona Restringida</th>
-            <th>Punt d'access</th>
+            <th>Punto de access</th>
             <th>Hora de lectura</th>
-            <th>Nom del visitant</th>
-            <th>Tipus d'acreditac</th>
-            <th>Resultat validació</th>
+            <th>Nombre del visitante</th>
+            <th>Tipo de acreditación</th>
+            <th>Resultado validación</th>
         </tr>
 
         <tr>
             <td rowspan="4">Zona VIP</td>
-            <td>Porta Nord</td>
+            <td>Puerta Norte</td>
             <td>21:30</td>
             <td>Laia Soler</td>
             <td>VIP</td>
-            <td><i class="fa-solid fa-check-circle"></i> Accés autoritzat</td>
+            <td><i class="fa-solid fa-check-circle"></i> Acceso autorizado</td>
         </tr>
 
         <tr>
-            <td>Escales A</td>
+            <td>Escaleras A</td>
             <td>21:35</td>
             <td>Marc Vidal</td>
-            <td>Premsa</td>
-            <td><i class="fa-solid fa-circle-xmark"></i> Accés denegat</td>
+            <td>Prensa</td>
+            <td><i class="fa-solid fa-circle-xmark"></i> Acceso denegado</td>
         </tr>
 
         <tr>
@@ -44,81 +44,109 @@
             <td>21:40</td>
             <td>Júlia Costa</td>
             <td>VIP</td>
-            <td>Accés autoritzat</td>
+            <td>Acceso autorizado</td>
         </tr>
 
         <tr>
-            <td>Porta Nord</td>
+            <td>Puerta Norte</td>
             <td>21:45</td>
             <td>Nil Ferrer</td>
             <td>Artista</td>
-            <td>Caducat</td>
+            <td>Caducado</td>
         </tr>
 
         <tr>
             <td rowspan="3">Zona Backstage</td>
-            <td>Porta Lateral</td>
+            <td>Puerta Lateral</td>
             <td>22:00</td>
             <td>Anna Puig</td>
             <td>Artista</td>
-            <td><i class="fa-solid fa-check-circle"></i> Accés autoritzat</td>
+            <td><i class="fa-solid fa-check-circle"></i> Acceso autorizado</td>
         </tr>
         
         <tr>
-            <td>Accés Escenari</td>
+            <td>Acces Escenario</td>
             <td>22:05</td>
             <td>Clara Rius</td>
             <td>Staff</td>
-            <td>Accés autoritzat</td>
+            <td>Acceso autorizado</td>
         </tr>
 
         <tr>
-            <td>Porta Lateral</td>
+            <td>Puerta Lateral</td>
             <td>22:10</td>
             <td>Pol Martí</td>
-            <td>Premsa</td>
-            <td><i class="fa-solid fa-circle-xmark"></i> Accés denegat</td>
+            <td>Prensa</td>
+            <td><i class="fa-solid fa-circle-xmark"></i> Acceso denegado</td>
         </tr>
 
         <tr>
             <td rowspan="3">Camerinos</td>
-            <td>Passadís 1</td>
+            <td>Pasillo 1</td>
             <td>22:15</td>
             <td>Emma Solà</td>
             <td>Staff</td>
-            <td>Accés autoritzat</td>
+            <td>Acceso autorizado</td>
         </tr>
 
         <tr>
-            <td>Porta Camerino B</td>
+            <td>Puerta Camerino B</td>
             <td>22:20</td>
             <td>Marina Gil</td>
             <td>VIP</td>
-            <td>Caducat</td>
+            <td>Caducado</td>
         </tr>
 
         <tr>
-            <td>Passadís 1</td>
+            <td>Pasillo 1</td>
             <td>22:25</td>
             <td>Roger Pons</td>
             <td>Artista</td>
-            <td><i class="fa-solid fa-check-circle"></i> Accés autoritzat</td>
+            <td><i class="fa-solid fa-check-circle"></i> Acceso autorizado</td>
         </tr>
     </table>
 
-    <h2>Sol·licitud de Passi VIP</h2>
+    <h2>Solicitud de Acceso VIP</h2>
 
     <form action="#" method="get">
         <fieldset>
-            <legend>Formulari de Sol·licitud</legend>
+            <legend>Datos de la Solicitud</legend>
 
-            <label for="codi">Codi d'autorització:</label>
-            <input type="password" id="codi" name="codi" required><br><br>
+            <p>
+                <label for="codi">Código de autorización:</label>
+                <input type="password" id="codi" name="codi" required><br>
+            </p>
+
+            <p>
+                <label for="email">Email del invitado:</label>
+                <input type="email" id="email" name="email" required><br>
+            </p>
+
+            <p>Zonas permitidas (puede seleccionar más de una):</p>
+            <label for="camerinos">Camerinos</label>
+            <input type="checkbox" id="camerinos" name="zonas" value="Camerinos"><br>
+            <label for="escenari">Escenario</label>
+            <input type="checkbox" id="escenari" name="zonas" value="Escenario"><br>
+            <label for="zona-vip">Zona VIP</label>
+            <input type="checkbox" id="zona-vip" name="zonas" value="Zona VIP"><br>
+            <label for="prensa">Prensa</label>
+            <input type="checkbox" id="prensa" name="zonas" value="Prensa"><br>
+
+            <p>
+                <label for="pulsera">Color de la pulsera:</label><br>
+                <select id="pulsera" name="pulsera" required>
+                    <option value="">Seleccione un color</option>
+                    <option value="rojo">Rojo</option>
+                    <option value="azul">Azul</option>
+                    <option value="verde">Verde</option>
+                    <option value="amarillas">Amarillas</option>
+                    <option value="negra">Negra</option>
+                </select>
+            </p>
+            
+            <input type="submit" value="Enviar Solicitud">
         </fieldset>
     </form>
-
-
-
 
 </body>
 </html>
