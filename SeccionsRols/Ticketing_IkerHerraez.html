@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla_Ticketing</title>
+</head>
+
+<body>
+    <header>
+        <h1>Atención al Cliente / Ticketing</h1>
+        <p>Iker Herráez</p>
+    </header>
+
+    <hr>
+    <nav>
+        <ul>
+            <li><a href="CoordinacioEscenaris_AdrianMacias.html">Coordinación de Escenarios</a></li>
+            <li><a href="DepartamentRRHH_OriolVargas.html">Departamento RRHH</a></li>
+            <li><a href="DepartamentSeguretat_AlexeiLopez.html">Departamento de Seguridad</a></li>
+            <li><a href="DepartamentLogistica_SergiGarcia.html">Departamento de Logística</a></li>
+            <li><a href="../index.html">Volver</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <main>
+        <section>
+            <h2>Resumen de Ventas por Tipos</h2>
+            <table border="3">
+                <thead>
+                    <tr>
+                        <th colspan="6">Datos Ecónomicos</th>
+                    </tr>
+
+                    <tr>
+                        <th>ID Transacción ▲ ▼</th>
+                        <th>Hora ▲ ▼</th>
+                        <th>Canal de Venta ▲ ▼</th>
+                        <th>Tipo de Entrada ▲ ▼</th>
+                        <th>Metodo de Pago ▲ ▼</th>
+                        <th>Importe Final ▲ ▼</th>
+                    </tr>
+
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A001</td>
+                        <td>12:45</td>
+                        <td>Web</td>
+                        <td>General</td>
+                        <td>PayPal</td>
+                        <td>45€</td>
+                    </tr>
+                    <tr>
+                        <td>A002</td>
+                        <td>09:18</td>
+                        <td>Web</td>
+                        <td>Early Bird</td>
+                        <td>PayPal</td>
+                        <td>65€</td>
+                    </tr>
+                    <tr>
+                        <td>A003</td>
+                        <td>10:30</td>
+                        <td>App</td>
+                        <td>General</td>
+                        <td>PayPal</td>
+                        <td>45€</td>
+                    </tr>
+                    <tr>
+                        <td>A004</td>
+                        <td>11:45</td>
+                        <td>Taquilla</td>
+                        <td>General</td>
+                        <td>Efectiu</td>
+                        <td>45€</td>
+                    </tr>
+                    <tr>
+                        <td>A005</td>
+                        <td>12:06</td>
+                        <td>Web</td>
+                        <td>VIP</td>
+                        <td>PayPal</td>
+                        <td>100€</td>
+                    </tr>
+                    <tr>
+                        <td>A006</td>
+                        <td>12:15</td>
+                        <td>Web</td>
+                        <td>Early Bird</td>
+                        <td>PayPal</td>
+                        <td>65€</td>
+                    </tr>
+                    <tr>
+                        <td>A007</td>
+                        <td>17:23</td>
+                        <td>App</td>
+                        <td>General</td>
+                        <td>PayPal</td>
+                        <td>45€</td>
+                    </tr>
+                    <tr>
+                        <td>A008</td>
+                        <td>19:17</td>
+                        <td>App</td>
+                        <td>General</td>
+                        <td>PayPal</td>
+                        <td>45€</td>
+                    </tr>
+                    <tr>
+                        <td>A009</td>
+                        <td>20:30</td>
+                        <td>Taquilla</td>
+                        <td>General</td>
+                        <td>Targeta</td>
+                        <td>45€</td>
+                    </tr>
+                    <tr>
+                        <td>A010</td>
+                        <td>21:45</td>
+                        <td>App</td>
+                        <td>VIP</td>
+                        <td>PayPal</td>
+                        <td>100€</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="5">Total:</td>
+                        <td>600 €</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+        </section>
+        <hr>
+        <section>
+            <h2>Reclamación de Usuario</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Datos del Usuario</legend>
+                    <div>
+                        <label for="comanda">Número de Comanda:</label>
+                        <input type="number" id="comanda" name="comanda" min="0" max="9999999999" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="fecha">Fecha de la Compra:</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="correo">Correo Electrónico:</label>
+                        <input type="email" id="correo" name="correo" placeholder="tu.email@ejemplo.com" required>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="reset" value="Borrar formulario">
+                        <input type="submit" value="Enviar reclamación">
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 StandBy Ticketing. Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>
