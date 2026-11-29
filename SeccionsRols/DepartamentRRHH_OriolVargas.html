@@ -41,8 +41,144 @@
                         <th>Sábado ▲ ▼</th>
                         <th>Domingo ▲ ▼</th>
                     </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Marc Vila</td>
+                        <td colspan="3">Baja Médica</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                    </tr>
+                    <tr>
+                        <td>Laia Puig</td>
+                        <td>Mañana</td>
+                        <td>Mañana</td>
+                        <td colspan="3">Baja Médica</td>
+                        <td>Tarde</td>
+                        <td>Tarde</td>
+                    </tr>
+                    <tr>
+                        <td>Jordi Soler</td>
+                        <td>Tarde</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Mañana</td>
+                        <td colspan="3">Baja Médica</td>
+                    </tr>
+                    <tr>
+                        <td>Anna Serra</td>
+                        <td colspan="7">NO DISPONIBLE (Vacaciones)</td>
+                    </tr>
+                    <tr>
+                        <td>Pol Ferrer</td>
+                        <td colspan="7">NO DISPONIBLE (Vacaciones)</td>
+                    </tr>
+                    <tr>
+                        <td>Carla Roca</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                    </tr>
+                    <tr>
+                        <td>David Martí</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                    </tr>
+                    <tr>
+                        <td>Núria Pons</td>
+                        <td>Mañana</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                    </tr>
+                    <tr>
+                        <td>Eric Blanch</td>
+                        <td>Tarde</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                    </tr>
+                    <tr>
+                        <td>Marta Vidal</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                        <td>Mañana</td>
+                        <td>Tarde</td>
+                        <td>Mañana</td>
+                    </tr>
+                </tbody>
             </table>
         </section>
+    
+    <hr>
+
+    <section>
+        <h2>Alta de Nuevo Trabajador</h2>
+        <p>Formulario para registrar la contratación de nuevo personal en el portal.</p>
+        
+        <form action="#" method="post">
+            <fieldset>
+                <legend><strong>Datos Personales:</strong></legend>
+            <div>
+                <label for="nombre_completo">Nombre completo (nombre y apellido):</label><br>
+                <input type="text" id="nombre_completo" name="nombre_completo" placeholder="Ej: Oriol Vargas Lara" size="40" required>
+            </div>
+            <div>
+                <label for="dni">DNI:</label><br>
+                <input type="text" id="dni" name="dni" placeholder="12345678X" maxlength="9" required>
+            </div>
+            <div>
+                <label for="fecha_nacimiento">Fecha de nacimiento:</label><br>
+                <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+            </div>
+            </fieldset>
+            <fieldset>
+                <legend><strong>Datos Laborales y Documentación:</strong></legend>
+            <div>
+                <label for="departamento">Departamento asignado:</label>
+                <select id="departamento" name="departamento" required>
+                    <option value="">-- Selecciona un departamento --</option>
+                    <option value="grupo_tecnico">Grup Tècnic</option>
+                    <option value="grupo_logistica">Grup Logística</option>
+                    <option value="dept_administracion">Dept. Administració</option>
+                </select>
+            </div>
+            <div>
+                <label for="curriculum">Subir Currículum (PDF):</label>
+                <input type="file" id="curriculum" name="curriculum" accept=".pdf" required>
+            </div>
+            </fieldset>
+            <div>
+                <button type="submit">Dar de Alta Trabajador</button>
+            </div>
+        </form>
+    </section>
     </main>
+
+    <hr>
+
+    <footer>
+        <p><img src="../img/Email.png" alt="Email" width="20" height="20"><strong>StandBy@gmail.com</strong></p>
+        <p><img src="../img/telefono.png" alt="Teléfono" width="20" height="20"> <strong>678 12 23 43</strong></p>
+    </footer>
 </body>
 </html>
