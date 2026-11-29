@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguretat</title>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <h1>Departament de Seguretat</h1>
+    <p>Panell d'exemple per consultar accessos a zones restringides i demanar un passi VIP</p>
+
+    <h2>Registre d'Accessos i Zones</h2>
+    <table>
+        <tr>
+            <th>Zona Restringida</th>
+            <th>Punt d'access</th>
+            <th>Hora de lectura</th>
+            <th>Nom del visitant</th>
+            <th>Tipus d'acreditac</th>
+            <th>Resultat validació</th>
+        </tr>
+
+        <tr>
+            <td rowspan="4">Zona VIP</td>
+            <td>Porta Nord</td>
+            <td>21:30</td>
+            <td>Laia Soler</td>
+            <td>VIP</td>
+            <td><i class="fa-solid fa-check-circle"></i> Accés autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Escales A</td>
+            <td>21:35</td>
+            <td>Marc Vidal</td>
+            <td>Premsa</td>
+            <td><i class="fa-solid fa-circle-xmark"></i> Accés denegat</td>
+        </tr>
+
+        <tr>
+            <td>Ascensor 3</td>
+            <td>21:40</td>
+            <td>Júlia Costa</td>
+            <td>VIP</td>
+            <td>Accés autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Porta Nord</td>
+            <td>21:45</td>
+            <td>Nil Ferrer</td>
+            <td>Artista</td>
+            <td>Caducat</td>
+        </tr>
+
+        <tr>
+            <td rowspan="3">Zona Backstage</td>
+            <td>Porta Lateral</td>
+            <td>22:00</td>
+            <td>Anna Puig</td>
+            <td>Artista</td>
+            <td><i class="fa-solid fa-check-circle"></i> Accés autoritzat</td>
+        </tr>
+        
+        <tr>
+            <td>Accés Escenari</td>
+            <td>22:05</td>
+            <td>Clara Rius</td>
+            <td>Staff</td>
+            <td>Accés autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Porta Lateral</td>
+            <td>22:10</td>
+            <td>Pol Martí</td>
+            <td>Premsa</td>
+            <td><i class="fa-solid fa-circle-xmark"></i> Accés denegat</td>
+        </tr>
+
+        <tr>
+            <td rowspan="3">Camerinos</td>
+            <td>Passadís 1</td>
+            <td>22:15</td>
+            <td>Emma Solà</td>
+            <td>Staff</td>
+            <td>Accés autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Porta Camerino B</td>
+            <td>22:20</td>
+            <td>Marina Gil</td>
+            <td>VIP</td>
+            <td>Caducat</td>
+        </tr>
+
+        <tr>
+            <td>Passadís 1</td>
+            <td>22:25</td>
+            <td>Roger Pons</td>
+            <td>Artista</td>
+            <td><i class="fa-solid fa-check-circle"></i> Accés autoritzat</td>
+        </tr>
+    </table>
+
+    <h2>Sol·licitud de Passi VIP</h2>
+
+    <form action="#" method="get">
+        <fieldset>
+            <legend>Formulari de Sol·licitud</legend>
+
+            <label for="codi">Codi d'autorització:</label>
+            <input type="password" id="codi" name="codi" required><br><br>
+        </fieldset>
+    </form>
+
+
+
+
+</body>
+</html>
