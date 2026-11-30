@@ -5,13 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Departamento de Logística</title>
     <link rel="icon" type="image/png" href="../img/icono.png">
-</head>
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Departamento de Logística</title>
-    <link rel="icon" type="image/png" href="../img/icono.png">
     <style>
+        table, th, td {
+            border: 1px solid black;
+        }
         td img {
             width: 60px;
             height: 60px;
@@ -22,10 +19,10 @@
     </style>
 </head>
 <body>
-    <header> 
+    <header>
         <h1>Departamento de Logística</h1>
         <p>Sergi Garcia</p>
-    </header> 
+    </header>
 <hr>
 <nav>
   <ul>
@@ -36,7 +33,7 @@
     <li><a href="../index.html">Volver</a></li>
   </ul>
 </nav>
-   
+
 <hr>
 <main>
   <section>
@@ -44,7 +41,7 @@
     <p>Estado actual del inventario que tenemos ahora mismo en el festival: aquí tenéis
         los precios y los productos disponibles.</p>
 
-        <table border="1">
+        <table>
         <thead>
             <tr>
                 <th>Producto ▲ ▼</th>
@@ -131,12 +128,12 @@
                 <td>Whisky</td>
                 <td><img src="../img/whisky.jpg" alt="Whisky"></td>
                 <td>20</td>
-                <td>10,00 €</td> 
+                <td>10,00 €</td>
             </tr>
         </tbody>
         <tfoot>
             <tr>
-                <th colspan="3">Valor total de el inventario</th>
+                <th colspan="3">Valor total del inventario</th>
                 <th>2.715,00 €</th>
             </tr>
         </tfoot>
@@ -144,7 +141,7 @@
     </section>
 
 <hr>
-    <section> 
+    <section>
         <h2>Pedido a proveedor</h2>
         <p>Rellena este formulario para pedir más productos al proveedor.</p>
 
@@ -161,7 +158,6 @@
                 <label for="fecha_entrega">Fecha límite de entrega:</label>
                 <input type="date" id="fecha_entrega" name="fecha_entrega" required>
             </fieldset>
-            
 
             <fieldset>
                 <legend>Confirmación</legend>
